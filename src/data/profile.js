@@ -127,6 +127,7 @@ export const coreProjects = [
         year: "2025",
         status: "Case Study",
         caseStudyId: "adani-saksham",
+        link: "https://adanisaksham.com/",
         description:
             "End-to-end digital Learning Management System bringing learners, trainers and administrators together across a web application, learner dashboard, trainer dashboard, and admin panel.",
         highlights: [

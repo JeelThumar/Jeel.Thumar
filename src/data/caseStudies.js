@@ -120,6 +120,7 @@ export const caseStudies = [
         role: "Independent Product Designer (UX/UI)",
         period: "3–6 Months",
         scale: "Web App · Admin Panel · Trainer Dashboard · Learner Dashboard",
+        liveReference: "https://adanisaksham.com/",
         summary:
             "Adani Saksham is a learning and skill-development platform designed to bring learners, trainers, and administrators together within one structured digital ecosystem. I independently owned the complete UX/UI design—translating business requirements and stakeholder discussions into clear information architecture, role-based workflows, and responsive interfaces.",
         overview: [

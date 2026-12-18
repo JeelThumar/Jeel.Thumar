@@ -126,17 +126,30 @@ const CoreProjects = ({
                                                 <ArrowUpRight size={15} />
                                             </a>
                                         ) : (
-                                            <Link
-                                                to={targetHref}
-                                                className="inline-flex items-center gap-1 font-syne font-bold text-xs uppercase tracking-wider text-black hover:text-purple-600 transition-colors shrink-0"
-                                            >
-                                                <span>
-                                                    {project.status === 'Featured Case Study' || project.status === 'Case Study'
-                                                        ? 'Read Case Study'
-                                                        : 'View Scope'}
-                                                </span>
-                                                <ArrowUpRight size={15} />
-                                            </Link>
+                                            <div className="flex items-center gap-3 shrink-0">
+                                                {project.link && (
+                                                    <a
+                                                        href={project.link}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="inline-flex items-center gap-1 font-mono text-xs uppercase tracking-wider text-black/65 hover:text-purple-600 transition-colors"
+                                                    >
+                                                        <span>Live</span>
+                                                        <ArrowUpRight size={14} />
+                                                    </a>
+                                                )}
+                                                <Link
+                                                    to={targetHref}
+                                                    className="inline-flex items-center gap-1 font-syne font-bold text-xs uppercase tracking-wider text-black hover:text-purple-600 transition-colors"
+                                                >
+                                                    <span>
+                                                        {project.status === 'Featured Case Study' || project.status === 'Case Study'
+                                                            ? 'Read Case Study'
+                                                            : 'View Scope'}
+                                                    </span>
+                                                    <ArrowUpRight size={15} />
+                                                </Link>
+                                            </div>
                                         )}
                                     </div>
                                 </motion.div>

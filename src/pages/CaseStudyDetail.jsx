@@ -122,7 +122,7 @@ const CaseStudyDetail = () => {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 bg-black text-white rounded-full font-syne font-bold text-xs md:text-sm hover:bg-black/80 transition-colors"
                     >
-                        Live Reference <ArrowUpRight size={16} />
+                        Visit Live Site <ArrowUpRight size={16} />
                     </a>
                 )}
             </div>

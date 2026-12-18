@@ -83,7 +83,7 @@ const CaseStudiesPage = () => {
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 border border-black/20 rounded-lg text-xs md:text-sm font-syne font-bold uppercase tracking-wider hover:border-black hover:bg-black/5 transition-colors"
                                     >
-                                        <span>Live Reference</span>
+                                        <span>Visit Live</span>
                                         <ArrowUpRight size={16} />
                                     </a>
                                 )}
