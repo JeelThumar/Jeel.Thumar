@@ -122,19 +122,19 @@ export const coreProjects = [
         id: "adani-saksham",
         title: "Adani Saksham",
         category: "Learning & Skill Development",
-        platform: "Web Portal",
-        role: "UI/UX Design",
+        platform: "Web App & 3 Role Dashboards",
+        role: "Independent Product Designer (UX/UI)",
         year: "2025",
-        status: "Case Study in Synthesis",
+        status: "Case Study",
         caseStudyId: "adani-saksham",
         description:
-            "Designed experiences for learners, trainers and administrators, including course catalogues, dashboards, reporting modules and course-launch workflows.",
+            "End-to-end digital Learning Management System bringing learners, trainers and administrators together across a web application, learner dashboard, trainer dashboard, and admin panel.",
         highlights: [
-            "Three-role portal for Learners, Trainers & Admins",
-            "Course catalogues, dashboards & reporting modules",
-            "End-to-end course-launch workflows"
+            "Complete UX/UI across 4 platform surfaces (3–6 months)",
+            "Course catalogues, dashboards, reporting & course-launch flows",
+            "Unified UX architecture supporting SDG 4 – Quality Education"
         ],
-        tech: ["EdTech", "Web Portal", "Role-Based UX", "Reporting"]
+        tech: ["LMS", "UX Architecture", "Multi-Role UX", "Prototyping"]
     },
     {
         id: "group-landmark",

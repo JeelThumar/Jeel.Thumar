@@ -7,6 +7,7 @@ import { useSpotlightColor } from '../context/SpotlightContext';
 
 const STATUS_STYLES = {
     'Featured Case Study': 'bg-purple-200 text-black border-black',
+    'Case Study': 'bg-purple-200 text-black border-black',
     'Shipped Live': 'bg-green-200 text-black border-black',
     'In Dev': 'bg-yellow-200 text-black border-black',
     'Case Study in Synthesis': 'bg-gray-100 text-black/80 border-black/20'
@@ -129,7 +130,11 @@ const CoreProjects = ({
                                                 to={targetHref}
                                                 className="inline-flex items-center gap-1 font-syne font-bold text-xs uppercase tracking-wider text-black hover:text-purple-600 transition-colors shrink-0"
                                             >
-                                                <span>{project.caseStudyId === 'guestpostlinks-admin' ? 'Read Case Study' : 'View Scope'}</span>
+                                                <span>
+                                                    {project.status === 'Featured Case Study' || project.status === 'Case Study'
+                                                        ? 'Read Case Study'
+                                                        : 'View Scope'}
+                                                </span>
                                                 <ArrowUpRight size={15} />
                                             </Link>
                                         )}

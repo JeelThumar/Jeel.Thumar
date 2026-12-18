@@ -40,7 +40,7 @@ const CaseStudiesPage = () => {
                         <div className="flex flex-wrap items-center gap-2.5 mb-5">
                             <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-yellow-300 border border-black rounded-full text-xs font-syne font-bold uppercase tracking-wider">
                                 <Sparkles size={13} />
-                                Featured Case Study
+                                {study.badge || 'Featured Case Study'}
                             </span>
                             <span className="px-3 py-1 bg-black/5 rounded-full text-xs font-mono text-black/70">
                                 {study.client}
